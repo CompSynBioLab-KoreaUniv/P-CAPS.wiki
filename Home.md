@@ -1,4 +1,4 @@
-# P-CAPS wiki 
+# P-CAPS ver 0.1
 
 **P-CAPS(Prokaryotic contigs annotation pipeline server)** performs genome prediction and annotation on prokaryotic genomic sequence.    
 
