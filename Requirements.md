@@ -11,9 +11,20 @@ We make P-CAPS for end users who deal with bioinformatics for their experiments.
 + Tool list  
   
    + RNAmmer - Finding rRNA region (Academic use)  
+     http://www.cbs.dtu.dk/cgi-bin/sw_request?rnammer
    + tRNAscan-SE - Finding tRNA region  
+     http://lowelab.ucsc.edu/tRNAscan-SE/
    + Prodigal - Gene prediction  
+     http://prodigal.ornl.gov/
    + GenemarkS - Gene prediction (Academic use)  
+     http://exon.gatech.edu/Genemark/index.html
    + Blastp(DB:Uniprot90) - Protein naming using by protein DB  
-   + InterProScan - Functional annotation (Academic use)  
+     https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download
+   + InterProScan - Functional annotation   
+     https://www.ebi.ac.uk/interpro/download.html
+     + Pfam : http://pfam.xfam.org/  
+     + Phobius : http://phobius.sbc.su.se/ (Academic use)  
+     + TMHMM : http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm (Academic use)  
+     + SignalP : http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp (Academic use)  
    + JBrowse - Annotation result visualization  
+     http://jbrowse.org/
