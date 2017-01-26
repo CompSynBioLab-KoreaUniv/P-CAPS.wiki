@@ -8,23 +8,23 @@ We make P-CAPS for end users who deal with bioinformatics for their experiments.
    Because our code contact to your server and run on your LINUX system.
 3. We develop this server for academic use. Because some tools can use in academic part, Please do not use our source code for commercial works.
 4. Install needed tools for running P-CAPS server.
-+ Tool list  
+    + Tool list  
   
-   + RNAmmer - Finding rRNA region (Academic use)  
-     http://www.cbs.dtu.dk/cgi-bin/sw_request?rnammer
-   + tRNAscan-SE - Finding tRNA region  
-     http://lowelab.ucsc.edu/tRNAscan-SE/
-   + Prodigal - Gene prediction  
-     http://prodigal.ornl.gov/
-   + GenemarkS - Gene prediction (Academic use)  
-     http://exon.gatech.edu/Genemark/index.html
-   + Blastp(DB:Uniprot90) - Protein naming using by protein DB  
-     https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download
-   + InterProScan - Functional annotation   
-     https://www.ebi.ac.uk/interpro/download.html
-     + Pfam : http://pfam.xfam.org/  
-     + Phobius : http://phobius.sbc.su.se/ (Academic use)  
-     + TMHMM : http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm (Academic use)  
-     + SignalP : http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp (Academic use)  
-   + JBrowse - Annotation result visualization  
-     http://jbrowse.org/
+       + RNAmmer - Finding rRNA region (Academic use)  
+         http://www.cbs.dtu.dk/cgi-bin/sw_request?rnammer
+       + tRNAscan-SE - Finding tRNA region  
+         http://lowelab.ucsc.edu/tRNAscan-SE/
+       + Prodigal - Gene prediction  
+         http://prodigal.ornl.gov/
+       + GenemarkS - Gene prediction (Academic use)  
+         http://exon.gatech.edu/Genemark/index.html
+       + Blastp(DB:Uniprot90) - Protein naming using by protein DB  
+         https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download
+       + InterProScan - Functional annotation   
+         https://www.ebi.ac.uk/interpro/download.html
+         + Pfam : http://pfam.xfam.org/  
+         + Phobius : http://phobius.sbc.su.se/ (Academic use)  
+         + TMHMM : http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm (Academic use)  
+         + SignalP : http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp (Academic use)  
+       + JBrowse - Annotation result visualization  
+         http://jbrowse.org/
