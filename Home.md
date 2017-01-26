@@ -16,6 +16,4 @@ It is available for all non-commercial user. Do not use P-CAPS for commercial pu
 + Prof. In-Geol Choi : igchoi@korea.ac.kr  
 
   
-###Detail  
-***
-Manual is avaliable via P-CAPS wiki.  
+  
