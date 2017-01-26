@@ -8,7 +8,7 @@ We make P-CAPS for end users who deal with bioinformatics for their experiments.
    Because our code contact to your server and run on your LINUX system.
 3. We develop this server for academic use. Because some tools can use in academic part, Please do not use our source code for commercial works.
 4. Install needed tools for running P-CAPS server.
- + Tool list  
++ Tool list  
   
    + RNAmmer - Finding rRNA region (Academic use)  
      http://www.cbs.dtu.dk/cgi-bin/sw_request?rnammer
