@@ -8,6 +8,9 @@
 ***
 It is available for all non-commercial user. Do not use P-CAPS for commercial purpose.  
 
+###Release note  
+***  
+_[Jan, 2017] Version 0.1 is released._  
   
 ###Contact
 ***
